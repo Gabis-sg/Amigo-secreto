@@ -54,7 +54,3 @@ No necesitas instalar dependencias externas. Solo abre el archivo index.html en 
  👩‍💻 Autor
 
 Desarrollado por Gabriela SG ✨
-
----
-
-¿Quieres que te lo deje en un estilo más **formal tipo selección laboral** (enfocado en entrevistas/procesos selectivos) o en un tono **más casual y amigable** (como para un proyecto personal o universitario)?
